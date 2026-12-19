@@ -59,7 +59,7 @@ namespace FDPSS06
 
         private void CrearArchivoDeTexto(string NombreDelArchivo)
         {
-            string rutaDelArchivo = "C:\\Users\\cristian\\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\\Documentos\\LOG" + NombreDelArchivo + "txt";
+            string rutaDelArchivo = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "LOG" + NombreDelArchivo + ".txt");
             string _Escribir_texto = txtTexto.Text;
 
             using (StreamWriter ArchivoLog = File.AppendText(rutaDelArchivo))
@@ -128,7 +128,7 @@ namespace FDPSS06
 
         //private void CrearArchivoDeTexto(string NombreDelArchivo)
         //{
-        //    string rutaDelArchivo = "C:\\Users\\cristian\\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\\Documentos\\LOG" + NombreDelArchivo + "txt";
+        //    string rutaDelArchivo = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "LOG" + NombreDelArchivo + ".txt");
         //    string _Escribir_texto = txtTexto.Text;
 
         //    using (StreamWriter ArchivoLog = File.AppendText(rutaDelArchivo))
@@ -147,7 +147,7 @@ namespace FDPSS06
 
         private void AdicionalTexto (string NombreDelArchivo)
         {
-            string _rutaDelArchivo = "C:\\Users\\cristian\\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\\Documentos\\LOG" + NombreDelArchivo + "txt";
+            string _rutaDelArchivo = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "LOG" + NombreDelArchivo + ".txt");
             string _texto = txtTexto.Text;
 
 
@@ -166,7 +166,7 @@ namespace FDPSS06
 
         private void LeerArchivo(string NombreArchivo)
         {
-            //string _rutaDelArchivo = "C:\\Users\\cristian\\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\\Documentos\\LOG" + NombreArchivo + "txt";
+            //string _rutaDelArchivo = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "LOG" + NombreArchivo + ".txt");
             string _rutaDelArchivo = NombreArchivo;
             string linea = " ";
             string texto = " ";

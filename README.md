@@ -23,10 +23,11 @@ covering the fundamentals of Windows desktop development.
   `USUARIO (NOMBRECORTO, CLAVE)` and the connection string configured in the
   `cnn` class
 
-## Run
+## Status
 
-Open `FDPSS06.csproj` in Visual Studio and press F5. The forms other than the
-login work without a database.
+First-year coursework, kept as a reference and no longer maintained. The published copy **does not build as
+is**: the project file references three `.resx` files and some image paths that are not in the repository.
+The source code of every form is complete and can be read here.
 
 ## Notes
 

@@ -18,8 +18,8 @@ namespace FDPSS06
         private Image imageOriginal;
         PictureBox pb;
 
-        string ruta = "C:\\Users\\cristian\\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\\Documentos\\Universidad itla\\FDPSS06\\FDPSS06";
-        string path = "C:\\Users\\cristian\\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\\Documentos\\Universidad itla\\FDPSS06\\FDPSS06\\itla.png";
+        string ruta = Application.StartupPath;
+        string path = System.IO.Path.Combine(Application.StartupPath, "itla.png");
 
         public FrmImagen()
         {
