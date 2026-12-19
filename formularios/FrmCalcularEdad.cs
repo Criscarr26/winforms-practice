@@ -1,5 +1,3 @@
-﻿using DocumentFormat.OpenXml.Bibliography;
-using Nest;
 using System;
 using System.Windows.Forms;
 
@@ -42,26 +40,17 @@ namespace FDPSS06
             this.Close();
         }
 
-        private void CalcularEdad(string data) 
-        {       
-        int day = Convert.ToInt32(data.Substring(0, 2));
-        int month = Convert.ToInt32(data.Substring(2, 2));
-        int year = Convert.ToInt32(data.Substring(4, 4));
-
-
-        int edad = DateTime.Today.Year - year;
-
-            if (DateTime.Today.Month < month)
+        private void CalcularEdad(string data)
+        {
+            try
             {
-                --edad;
+                LblEdad.Text = AgeCalculator.Calculate(data.Trim(), DateTime.Today).ToString();
             }
-
-            else if (DateTime.Today.Month == month && DateTime.Today.Day < day)
+            catch (Exception exception) when (exception is FormatException || exception is ArgumentOutOfRangeException)
             {
-                --edad;
-
+                MessageBox.Show(exception.Message, "Invalid date", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                TxtFecha.Focus();
             }
-            LblEdad.Text = edad.ToString();
         }
 
         private void TxtFecha_KeyPress(object sender, KeyPressEventArgs e)

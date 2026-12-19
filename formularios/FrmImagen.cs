@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -8,7 +8,6 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.IO;
-using DocumentFormat.OpenXml.Bibliography;
 
 namespace FDPSS06
 {
@@ -43,38 +42,33 @@ namespace FDPSS06
 
         private void BtnBimagen_Click(object sender, EventArgs e)
         {
-            OpenFileDialog openFileDialog1 = new OpenFileDialog();
-            openFileDialog1.Filter = "Archivos JPG (*.jpg)|*.jpg|Archivos PNG (*.png)|*.png|Todos los archivos (*.*)|*.*";
-            openFileDialog1.ShowDialog();
-
-            if (openFileDialog1.FileName != null)
+            using (OpenFileDialog dialog = new OpenFileDialog())
             {
+                dialog.Filter = "Image files (*.jpg;*.jpeg;*.png)|*.jpg;*.jpeg;*.png|All files (*.*)|*.*";
+                if (dialog.ShowDialog() != DialogResult.OK) return;
+
                 try
                 {
-                    string image = openFileDialog1.FileName;
-                    if (image == string.Empty || image == null)
+                    using (Image loaded = Image.FromFile(dialog.FileName))
                     {
-                        image = path;
+                        if (PicImagen.Image != null) PicImagen.Image.Dispose();
+                        PicImagen.Image = new Bitmap(loaded);
                     }
 
-                    lblRuta.Text = image;
-
-                    bmp = new Bitmap(image);
-                    imageOriginal = Image.FromFile(image);
-                    PicImagen.Image = imageOriginal;
-
-                    this.DoubleBuffered = true;
-
+                    bmp = new Bitmap(PicImagen.Image);
+                    lblRuta.Text = dialog.FileName;
                     Escribedgv();
                 }
-                catch
+                catch (ArgumentException)
                 {
-
+                    MessageBox.Show("The selected file is not a supported image.", "Invalid image", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 }
-                
+                catch (IOException exception)
+                {
+                    MessageBox.Show(exception.Message, "Could not open image", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                }
             }
         }
-
         private void BtnAImagen_Click(object sender, EventArgs e)
         {
             PicImagen.SizeMode = PictureBoxSizeMode.StretchImage;

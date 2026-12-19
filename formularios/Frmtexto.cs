@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -57,9 +57,19 @@ namespace FDPSS06
             }
         }
 
+        private static string GetDocumentPath(string fileName)
+        {
+            string safeName = Path.GetFileNameWithoutExtension(fileName.Trim());
+            if (string.IsNullOrWhiteSpace(safeName))
+            {
+                throw new ArgumentException("Enter a valid file name.", nameof(fileName));
+            }
+
+            return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), safeName + ".txt");
+        }
         private void CrearArchivoDeTexto(string NombreDelArchivo)
         {
-            string rutaDelArchivo = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "LOG" + NombreDelArchivo + ".txt");
+            string rutaDelArchivo = GetDocumentPath(NombreDelArchivo);
             string _Escribir_texto = txtTexto.Text;
 
             using (StreamWriter ArchivoLog = File.AppendText(rutaDelArchivo))
@@ -147,7 +157,7 @@ namespace FDPSS06
 
         private void AdicionalTexto (string NombreDelArchivo)
         {
-            string _rutaDelArchivo = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "LOG" + NombreDelArchivo + ".txt");
+            string _rutaDelArchivo = GetDocumentPath(NombreDelArchivo);
             string _texto = txtTexto.Text;
 
 

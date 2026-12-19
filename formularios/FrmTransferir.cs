@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -60,50 +60,20 @@ namespace FDPSS06
 
         private void Transferida_Hacia(string numExtension)
         {
-            int extension = Convert.ToInt32(numExtension);
-
-            switch (extension)
+            int extension;
+            if (!int.TryParse(numExtension, out extension) || extension < 0 || extension > 9)
             {
-                case 0:
-                    lblExtension.Text = "transferir a la Central telefonica";
-                    break;
-
-                case 1:
-                    lblExtension.Text = "transferir a Departamento de Ventas";
-                    break;
-
-                case 2:
-                    lblExtension.Text = "transferir a Departamento de Cobro";
-                    break;
-
-                case 3:
-                    lblExtension.Text = "transferir a Departamento de Mercadeo";
-                    break;
-
-                case 4:
-                    lblExtension.Text = "transferir a Distribucion y Despacho";
-                    break;
-
-                case 5:
-                    lblExtension.Text = "transferir a contabilidad";
-                    break;
-
-                case 6:
-                    lblExtension.Text = "transferir a Finanzas";
-                    break;
-
-                case 7:
-                    lblExtension.Text = "transferir a Operaciones";
-                    break;
-
-                case 8:
-                    lblExtension.Text = "transferir a Almacen";
-                    break;
-
-                case 9:
-                    lblExtension.Text = "transferir a Produccion";
-                    break;
+                MessageBox.Show("Enter an extension from 0 to 9.", "Invalid extension", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                TxtExtension.Focus();
+                return;
             }
-        }                
+
+            string[] departments =
+            {
+                "Main switchboard", "Sales", "Billing", "Marketing", "Distribution and dispatch",
+                "Accounting", "Finance", "Operations", "Warehouse", "Production"
+            };
+            lblExtension.Text = "Transfer to " + departments[extension];
+        }
     }
 }

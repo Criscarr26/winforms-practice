@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -8,7 +8,6 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Data.SqlClient;
-using Nest;
 namespace FDPSS06
 {
     public partial class FrmLogin : Form
@@ -41,19 +40,22 @@ namespace FDPSS06
 
         private void btnAceptar_Click(object sender, EventArgs e)
         {
-            if (txtUsuario.Text.Trim() != string.Empty)
+            if (string.IsNullOrWhiteSpace(txtUsuario.Text) || string.IsNullOrWhiteSpace(txtPassword.Text))
             {
-                if (txtPassword.Text.Trim() != string.Empty)
-                {
-                    if (txtPassword.Text.Trim() == password)
-                    {
-                        FrmMenu frm = new FrmMenu();
-                        frm.Show();
-                    }                   
-                }
+                MessageBox.Show("Enter both username and password.", "Login required", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            if (txtPassword.Text == password)
+            {
+                FrmMenu frm = new FrmMenu();
+                frm.Show();
+            }
+            else
+            {
+                MessageBox.Show("The username or password is incorrect.", "Login failed", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
-
         private void txtUsuario_KeyPress(object sender, KeyPressEventArgs e)
         {
             if((int)e.KeyChar == (int)Keys.Enter)
@@ -93,22 +95,34 @@ namespace FDPSS06
 
         private void BuscarUsuario(string CualUsuario)
         {
-            // Consulta parametrizada para evitar inyeccion SQL
-            string miQuery = "SELECT CLAVE FROM USUARIO WHERE NOMBRECORTO = @usuario";
-
-            using (SqlConnection cnx = new SqlConnection(cnn.db))
-            using (SqlCommand cmd = new SqlCommand(miQuery, cnx))
+            password = null;
+            if (string.IsNullOrWhiteSpace(cnn.db))
             {
-                cmd.Parameters.AddWithValue("@usuario", CualUsuario);
-                cnx.Open();
+                MessageBox.Show("Set the FDPSS06_SQL_CONNECTION environment variable to enable login.", "Database not configured", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
 
-                using (SqlDataReader rcd = cmd.ExecuteReader())
+            const string query = "SELECT CLAVE FROM USUARIO WHERE NOMBRECORTO = @usuario";
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(cnn.db))
+                using (SqlCommand command = new SqlCommand(query, connection))
                 {
-                    if (rcd.Read())
+                    command.Parameters.AddWithValue("@usuario", CualUsuario.Trim());
+                    connection.Open();
+                    using (SqlDataReader reader = command.ExecuteReader())
                     {
-                        password = rcd["CLAVE"].ToString();
+                        if (reader.Read()) password = reader["CLAVE"].ToString();
                     }
                 }
+            }
+            catch (SqlException exception)
+            {
+                MessageBox.Show("Could not connect to the configured login database. " + exception.Message, "Database error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            catch (InvalidOperationException exception)
+            {
+                MessageBox.Show(exception.Message, "Database error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }

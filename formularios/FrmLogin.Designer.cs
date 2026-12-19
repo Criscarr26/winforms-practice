@@ -1,4 +1,4 @@
-﻿namespace FDPSS06
+namespace FDPSS06
 {
     partial class FrmLogin
     {
@@ -51,7 +51,7 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Image = global::FDPSS06.Properties.Resources.OIP21;
+            this.pictureBox1.Image = global::FDPSS06.Properties.Resources.OIP;
             this.pictureBox1.Location = new System.Drawing.Point(7, 119);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(232, 113);

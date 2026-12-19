@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -8,6 +8,6 @@ namespace FDPSS06
 {
     public class cnn
     {
-        public static string db = @"data source=CRISCARR26\MSSQLSERVER02 ; Initial catalog = ; Integrated security = true";
+        public static string db = Environment.GetEnvironmentVariable("FDPSS06_SQL_CONNECTION");
     }
 }
