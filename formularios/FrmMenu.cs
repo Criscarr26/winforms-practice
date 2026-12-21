@@ -20,7 +20,7 @@ namespace FDPSS06
 
         private void FrmMenu_Load(object sender, EventArgs e)
         {
-            this.Text = "Menu General";
+            this.Text = "Main Menu";
             this.KeyPreview = true;
         }
 

@@ -62,20 +62,20 @@
             this.salirToolStripMenuItem});
             this.registroToolStripMenuItem.Name = "registroToolStripMenuItem";
             this.registroToolStripMenuItem.Size = new System.Drawing.Size(93, 29);
-            this.registroToolStripMenuItem.Text = "Registro";
+            this.registroToolStripMenuItem.Text = "Records";
             // 
             // calculadoraToolStripMenuItem
             // 
             this.calculadoraToolStripMenuItem.Name = "calculadoraToolStripMenuItem";
             this.calculadoraToolStripMenuItem.Size = new System.Drawing.Size(315, 34);
-            this.calculadoraToolStripMenuItem.Text = "Calculadora";
+            this.calculadoraToolStripMenuItem.Text = "Calculator";
             this.calculadoraToolStripMenuItem.Click += new System.EventHandler(this.calculadoraToolStripMenuItem_Click);
             // 
             // transferenciaDeLlamadasToolStripMenuItem
             // 
             this.transferenciaDeLlamadasToolStripMenuItem.Name = "transferenciaDeLlamadasToolStripMenuItem";
             this.transferenciaDeLlamadasToolStripMenuItem.Size = new System.Drawing.Size(315, 34);
-            this.transferenciaDeLlamadasToolStripMenuItem.Text = "Transferencia de llamadas";
+            this.transferenciaDeLlamadasToolStripMenuItem.Text = "Call Transfer";
             this.transferenciaDeLlamadasToolStripMenuItem.Click += new System.EventHandler(this.transferenciaDeLlamadasToolStripMenuItem_Click);
             // 
             // pictureBox1
@@ -92,21 +92,21 @@
             // 
             this.manejoDeImagenesToolStripMenuItem.Name = "manejoDeImagenesToolStripMenuItem";
             this.manejoDeImagenesToolStripMenuItem.Size = new System.Drawing.Size(315, 34);
-            this.manejoDeImagenesToolStripMenuItem.Text = "Manejo de imagenes";
+            this.manejoDeImagenesToolStripMenuItem.Text = "Image Handling";
             this.manejoDeImagenesToolStripMenuItem.Click += new System.EventHandler(this.manejoDeImagenesToolStripMenuItem_Click);
             // 
             // salirToolStripMenuItem
             // 
             this.salirToolStripMenuItem.Name = "salirToolStripMenuItem";
             this.salirToolStripMenuItem.Size = new System.Drawing.Size(315, 34);
-            this.salirToolStripMenuItem.Text = "Salir";
+            this.salirToolStripMenuItem.Text = "Exit";
             this.salirToolStripMenuItem.Click += new System.EventHandler(this.salirToolStripMenuItem_Click);
             // 
             // archivoLogToolStripMenuItem
             // 
             this.archivoLogToolStripMenuItem.Name = "archivoLogToolStripMenuItem";
             this.archivoLogToolStripMenuItem.Size = new System.Drawing.Size(315, 34);
-            this.archivoLogToolStripMenuItem.Text = "Crear archivo log";
+            this.archivoLogToolStripMenuItem.Text = "Create Log File";
             this.archivoLogToolStripMenuItem.Click += new System.EventHandler(this.archivoLogToolStripMenuItem_Click);
             // 
             // FrmMenu

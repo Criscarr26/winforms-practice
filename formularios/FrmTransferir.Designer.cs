@@ -47,7 +47,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(766, 108);
             this.label1.TabIndex = 0;
-            this.label1.Text = "Transferencia de llamadas";
+            this.label1.Text = "Call Transfer";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // label2
@@ -58,7 +58,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(322, 41);
             this.label2.TabIndex = 1;
-            this.label2.Text = " Digitar el numero de la extension";
+            this.label2.Text = " Enter the extension number";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // label3
@@ -69,7 +69,7 @@
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(439, 41);
             this.label3.TabIndex = 2;
-            this.label3.Text = "Transferir hacia";
+            this.label3.Text = "Transfer to";
             this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // lblExtension
@@ -98,7 +98,7 @@
             this.btnTransferir.Name = "btnTransferir";
             this.btnTransferir.Size = new System.Drawing.Size(210, 94);
             this.btnTransferir.TabIndex = 5;
-            this.btnTransferir.Text = "Transferir llamada";
+            this.btnTransferir.Text = "Transfer Call";
             this.btnTransferir.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnTransferir.UseVisualStyleBackColor = true;
             this.btnTransferir.Click += new System.EventHandler(this.btnTransferir_Click);
@@ -109,7 +109,7 @@
             this.btnSalir.Name = "btnSalir";
             this.btnSalir.Size = new System.Drawing.Size(210, 94);
             this.btnSalir.TabIndex = 6;
-            this.btnSalir.Text = "Salir";
+            this.btnSalir.Text = "Exit";
             this.btnSalir.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnSalir.UseVisualStyleBackColor = true;
             this.btnSalir.Click += new System.EventHandler(this.btnSalir_Click);
@@ -120,7 +120,7 @@
             this.btnlimpiar.Name = "btnlimpiar";
             this.btnlimpiar.Size = new System.Drawing.Size(210, 94);
             this.btnlimpiar.TabIndex = 7;
-            this.btnlimpiar.Text = "limpiar";
+            this.btnlimpiar.Text = "Clear";
             this.btnlimpiar.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnlimpiar.UseVisualStyleBackColor = true;
             this.btnlimpiar.Click += new System.EventHandler(this.btnlimpiar_Click);

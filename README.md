@@ -3,7 +3,8 @@
 Desktop application in **C# (.NET Framework 4.7.2, Windows Forms)** built for
 course FDPSS06 at ITLA. A main menu gives access to a set of practice forms
 covering the fundamentals of Windows desktop development. The interface is
-in Spanish.
+in English; the screenshots below were taken before the translation and still
+show the original Spanish labels.
 
 | Login | Age calculator | Call transfer |
 |---|---|---|

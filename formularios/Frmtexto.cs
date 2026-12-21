@@ -22,7 +22,7 @@ namespace FDPSS06
         private void Frmtexto_Load(object sender, EventArgs e)
         {
             this.KeyPreview = true;
-            this.Text = "Archivo de texto (log)";
+            this.Text = "Text File (log)";
         }
 
         private void Frmtexto_KeyDown(object sender, KeyEventArgs e)
@@ -101,7 +101,7 @@ namespace FDPSS06
         private void btnDialogo_Click(object sender, EventArgs e)
         {
             OpenFileDialog openFileDialog1 = new OpenFileDialog();
-            openFileDialog1.Filter = "Archivos txt (*.txt)|*.txt|Archivos csv (*.csv)|*.csv|Todos los archivos (*.*)|*.*";
+            openFileDialog1.Filter = "Text files (*.txt)|*.txt|CSV files (*.csv)|*.csv|All files (*.*)|*.*";
             openFileDialog1.ShowDialog();
 
             if (openFileDialog1.FileName != null)

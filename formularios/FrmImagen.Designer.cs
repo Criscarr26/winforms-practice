@@ -52,7 +52,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(1348, 117);
             this.label1.TabIndex = 0;
-            this.label1.Text = "Manejo de imagenes";
+            this.label1.Text = "Image Handling";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // BtnBimagen
@@ -61,7 +61,7 @@
             this.BtnBimagen.Name = "BtnBimagen";
             this.BtnBimagen.Size = new System.Drawing.Size(209, 86);
             this.BtnBimagen.TabIndex = 1;
-            this.BtnBimagen.Text = "Buscar imagen";
+            this.BtnBimagen.Text = "Find Image";
             this.BtnBimagen.UseVisualStyleBackColor = true;
             this.BtnBimagen.Click += new System.EventHandler(this.BtnBimagen_Click);
             // 
@@ -71,7 +71,7 @@
             this.BtnSeleccionar.Name = "BtnSeleccionar";
             this.BtnSeleccionar.Size = new System.Drawing.Size(211, 66);
             this.BtnSeleccionar.TabIndex = 2;
-            this.BtnSeleccionar.Text = "Seleccionar";
+            this.BtnSeleccionar.Text = "Select";
             this.BtnSeleccionar.UseVisualStyleBackColor = true;
             this.BtnSeleccionar.Click += new System.EventHandler(this.BtnSeleccionar_Click);
             // 
@@ -81,7 +81,7 @@
             this.BtnLimpiar.Name = "BtnLimpiar";
             this.BtnLimpiar.Size = new System.Drawing.Size(211, 66);
             this.BtnLimpiar.TabIndex = 3;
-            this.BtnLimpiar.Text = "Limpiar";
+            this.BtnLimpiar.Text = "Clear";
             this.BtnLimpiar.UseVisualStyleBackColor = true;
             this.BtnLimpiar.Click += new System.EventHandler(this.BtnLimpiar_Click);
             // 
@@ -91,7 +91,7 @@
             this.BtnAImagen.Name = "BtnAImagen";
             this.BtnAImagen.Size = new System.Drawing.Size(211, 66);
             this.BtnAImagen.TabIndex = 5;
-            this.BtnAImagen.Text = "Ajustar Imagen";
+            this.BtnAImagen.Text = "Fit Image";
             this.BtnAImagen.UseVisualStyleBackColor = true;
             this.BtnAImagen.Click += new System.EventHandler(this.BtnAImagen_Click);
             // 
@@ -101,7 +101,7 @@
             this.BtnGimagen.Name = "BtnGimagen";
             this.BtnGimagen.Size = new System.Drawing.Size(211, 66);
             this.BtnGimagen.TabIndex = 4;
-            this.BtnGimagen.Text = "Girar Imagen";
+            this.BtnGimagen.Text = "Rotate Image";
             this.BtnGimagen.UseVisualStyleBackColor = true;
             this.BtnGimagen.Click += new System.EventHandler(this.BtnGimagen_Click);
             // 
@@ -111,7 +111,7 @@
             this.BtnBorrar.Name = "BtnBorrar";
             this.BtnBorrar.Size = new System.Drawing.Size(211, 66);
             this.BtnBorrar.TabIndex = 7;
-            this.BtnBorrar.Text = "Borrar";
+            this.BtnBorrar.Text = "Delete";
             this.BtnBorrar.UseVisualStyleBackColor = true;
             this.BtnBorrar.Click += new System.EventHandler(this.BtnBorrar_Click);
             // 
@@ -121,7 +121,7 @@
             this.BtnInormal.Name = "BtnInormal";
             this.BtnInormal.Size = new System.Drawing.Size(211, 66);
             this.BtnInormal.TabIndex = 6;
-            this.BtnInormal.Text = "Imagen normal";
+            this.BtnInormal.Text = "Normal Image";
             this.BtnInormal.UseVisualStyleBackColor = true;
             this.BtnInormal.Click += new System.EventHandler(this.BtnInormal_Click);
             // 

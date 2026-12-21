@@ -47,7 +47,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(592, 119);
             this.label1.TabIndex = 0;
-            this.label1.Text = "Calcular Edad";
+            this.label1.Text = "Calculate Age";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // btnCalcular
@@ -56,7 +56,7 @@
             this.btnCalcular.Name = "btnCalcular";
             this.btnCalcular.Size = new System.Drawing.Size(164, 120);
             this.btnCalcular.TabIndex = 2;
-            this.btnCalcular.Text = "Calcular";
+            this.btnCalcular.Text = "Calculate";
             this.btnCalcular.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnCalcular.UseVisualStyleBackColor = true;
             this.btnCalcular.Click += new System.EventHandler(this.btnCalcular_Click);
@@ -67,7 +67,7 @@
             this.btnSalir.Name = "btnSalir";
             this.btnSalir.Size = new System.Drawing.Size(164, 120);
             this.btnSalir.TabIndex = 4;
-            this.btnSalir.Text = "Salir";
+            this.btnSalir.Text = "Exit";
             this.btnSalir.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnSalir.UseVisualStyleBackColor = true;
             this.btnSalir.Click += new System.EventHandler(this.btnSalir_Click);
@@ -82,7 +82,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(250, 40);
             this.label2.TabIndex = 3;
-            this.label2.Text = "Digite la fecha de nacimiento";
+            this.label2.Text = "Enter the date of birth";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // label3
@@ -95,7 +95,7 @@
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(250, 40);
             this.label3.TabIndex = 4;
-            this.label3.Text = "Su edad es";
+            this.label3.Text = "Your age is";
             this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // LblEdad
@@ -126,7 +126,7 @@
             this.btnlimpiar.Name = "btnlimpiar";
             this.btnlimpiar.Size = new System.Drawing.Size(164, 120);
             this.btnlimpiar.TabIndex = 3;
-            this.btnlimpiar.Text = "Limpiar";
+            this.btnlimpiar.Text = "Clear";
             this.btnlimpiar.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnlimpiar.UseVisualStyleBackColor = true;
             this.btnlimpiar.Click += new System.EventHandler(this.button1_Click);

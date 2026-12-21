@@ -29,7 +29,7 @@ namespace FDPSS06
         private void FrmImagen_Load(object sender, EventArgs e)
         {
             this.KeyPreview = true;
-            this.Text = "Imagenes";
+            this.Text = "Images";
         }
 
         private void FrmImagen_KeyDown(object sender, KeyEventArgs e)
@@ -97,7 +97,7 @@ namespace FDPSS06
             this.Dgv.ColumnHeadersVisible = true;
             this.Dgv.RowHeadersVisible = false;
 
-            this.Dgv.Columns.Add("C00", "Ruta Imagen");
+            this.Dgv.Columns.Add("C00", "Image Path");
 
             DataGridViewColumn
             column = Dgv.Columns[0]; column.Width = 600;

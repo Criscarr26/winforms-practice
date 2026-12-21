@@ -19,7 +19,7 @@ namespace FDPSS06
 
         private void FrmTransferir_Load(object sender, EventArgs e)
         {
-            this.Text = "Transferir llamadas";
+            this.Text = "Transfer Calls";
             this.KeyPreview = true;
         }
 

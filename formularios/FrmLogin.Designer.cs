@@ -68,7 +68,7 @@ namespace FDPSS06
             this.lbl1.Name = "lbl1";
             this.lbl1.Size = new System.Drawing.Size(244, 43);
             this.lbl1.TabIndex = 1;
-            this.lbl1.Text = "Usuario";
+            this.lbl1.Text = "Username";
             this.lbl1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lbl2
@@ -110,7 +110,7 @@ namespace FDPSS06
             this.btnAceptar.Name = "btnAceptar";
             this.btnAceptar.Size = new System.Drawing.Size(236, 75);
             this.btnAceptar.TabIndex = 5;
-            this.btnAceptar.Text = "entrar";
+            this.btnAceptar.Text = "Sign in";
             this.btnAceptar.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnAceptar.UseVisualStyleBackColor = true;
             this.btnAceptar.Click += new System.EventHandler(this.btnAceptar_Click);
@@ -121,7 +121,7 @@ namespace FDPSS06
             this.btnSalir.Name = "btnSalir";
             this.btnSalir.Size = new System.Drawing.Size(236, 75);
             this.btnSalir.TabIndex = 6;
-            this.btnSalir.Text = "salir";
+            this.btnSalir.Text = "Exit";
             this.btnSalir.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnSalir.UseVisualStyleBackColor = true;
             this.btnSalir.Click += new System.EventHandler(this.btnSalir_Click);

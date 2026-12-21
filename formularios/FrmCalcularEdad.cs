@@ -12,15 +12,15 @@ namespace FDPSS06
 
         private void FrmCalcularEdad_Load(object sender, EventArgs e)
         {
-            this.Text = "Calcular Edad"; // cambio del titulo del formulario ejecutado, nunca en desarrollo, solo cambia en ejecucion
-            this.KeyPreview = true; // activacion de las teclas de funciones,(solo si es true), para que ESC (en este caso) funcione, pero se activan todas
+            this.Text = "Calculate Age"; // sets the form title at run time only, never in the designer
+            this.KeyPreview = true; // turns on function keys (only when true) so ESC works here; it turns them all on
         }
 
         private void FrmCalcularEdad_KeyDown(object sender, KeyEventArgs e)
         {
-            if (e.KeyCode == Keys.Escape) // Aqui pregunta si la letra ESC fue presionada
+            if (e.KeyCode == Keys.Escape) // checks whether the ESC key was pressed
             {
-                this.Close(); // El formulario cierra
+                this.Close(); // the form closes
             }
 
         }

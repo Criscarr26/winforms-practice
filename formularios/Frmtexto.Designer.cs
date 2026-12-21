@@ -58,7 +58,7 @@
             this.BtnBimagen.Name = "BtnBimagen";
             this.BtnBimagen.Size = new System.Drawing.Size(249, 35);
             this.BtnBimagen.TabIndex = 11;
-            this.BtnBimagen.Text = "Cual es el nombre del Archivo";
+            this.BtnBimagen.Text = "What is the file name";
             this.BtnBimagen.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.BtnBimagen.UseVisualStyleBackColor = true;
             // 
@@ -70,7 +70,7 @@
             this.lblManejoDeArchivoDeTexto.Name = "lblManejoDeArchivoDeTexto";
             this.lblManejoDeArchivoDeTexto.Size = new System.Drawing.Size(1179, 62);
             this.lblManejoDeArchivoDeTexto.TabIndex = 10;
-            this.lblManejoDeArchivoDeTexto.Text = "Manejo de Archivo de Texto";
+            this.lblManejoDeArchivoDeTexto.Text = "Text File Handling";
             this.lblManejoDeArchivoDeTexto.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // txtNombreArchivo
@@ -115,7 +115,7 @@
             this.BtnSalir.Name = "BtnSalir";
             this.BtnSalir.Size = new System.Drawing.Size(211, 82);
             this.BtnSalir.TabIndex = 18;
-            this.BtnSalir.Text = "Salir";
+            this.BtnSalir.Text = "Exit";
             this.BtnSalir.TextAlign = System.Drawing.ContentAlignment.BottomRight;
             this.BtnSalir.UseVisualStyleBackColor = true;
             this.BtnSalir.Click += new System.EventHandler(this.BtnSalir_Click);
@@ -128,7 +128,7 @@
             this.BtnLeer.Name = "BtnLeer";
             this.BtnLeer.Size = new System.Drawing.Size(211, 82);
             this.BtnLeer.TabIndex = 17;
-            this.BtnLeer.Text = "Leer Archivo";
+            this.BtnLeer.Text = "Read File";
             this.BtnLeer.TextAlign = System.Drawing.ContentAlignment.BottomRight;
             this.BtnLeer.UseVisualStyleBackColor = true;
             this.BtnLeer.Click += new System.EventHandler(this.BtnLeer_Click);
@@ -141,7 +141,7 @@
             this.BtnAdicional.Name = "BtnAdicional";
             this.BtnAdicional.Size = new System.Drawing.Size(211, 82);
             this.BtnAdicional.TabIndex = 16;
-            this.BtnAdicional.Text = "Agregar Archivo";
+            this.BtnAdicional.Text = "Append to File";
             this.BtnAdicional.TextAlign = System.Drawing.ContentAlignment.BottomRight;
             this.BtnAdicional.UseVisualStyleBackColor = true;
             this.BtnAdicional.Click += new System.EventHandler(this.BtnAdicional_Click);
@@ -154,7 +154,7 @@
             this.BtnCrearArchivo.Name = "BtnCrearArchivo";
             this.BtnCrearArchivo.Size = new System.Drawing.Size(211, 82);
             this.BtnCrearArchivo.TabIndex = 15;
-            this.BtnCrearArchivo.Text = "Crear Archivo";
+            this.BtnCrearArchivo.Text = "Create File";
             this.BtnCrearArchivo.TextAlign = System.Drawing.ContentAlignment.BottomRight;
             this.BtnCrearArchivo.UseVisualStyleBackColor = true;
             this.BtnCrearArchivo.Click += new System.EventHandler(this.BtnCrearArchivo_Click);
